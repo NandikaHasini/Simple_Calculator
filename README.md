@@ -1,6 +1,6 @@
 🧮 CalculusPro is a premium, feature-rich web-based calculator designed with a modern Orange Dark Edition aesthetic. It combines powerful scientific calculations with a sleek, responsive, and professional user interface built using core web technologies.
 
-✨ Features
+✨ FEATURES:
 
 ➕➖✖️➗ Basic arithmetic operations
 📐 Scientific functions: sin, cos, tan, √, ^, %, 1/x
@@ -11,7 +11,7 @@
 ⌨️ Keyboard support (numbers, operators, Enter, Backspace)
 🧹 Quick controls: AC (All Clear) & Backspace
 
-🛠️ Tech Stack
+🛠️ TECH STACK:
 
 🌐 HTML5 – Semantic structure
 🎨 CSS3 (Vanilla) – Dark theme, glassmorphism, animations, responsiveness
